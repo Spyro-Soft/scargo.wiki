@@ -1,0 +1,1 @@
+Project documentation can be found [here](https://spyro-soft.github.io/scargo/index.html) (https://spyro-soft.github.io/scargo/index.html)
